@@ -1,0 +1,2 @@
+"""Demo package for StreamGraphRAG"""
+
